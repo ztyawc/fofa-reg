@@ -1,0 +1,5 @@
+__pycache__/
+captchas/
+*.pyc
+last_register_response.html
+registered_accounts.txt
